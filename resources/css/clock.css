@@ -1,0 +1,13 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    background-color: red;
+    color: white;
+
+    height: 60px;
+    width: 2100px;
+}

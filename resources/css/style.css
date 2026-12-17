@@ -1,0 +1,344 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+}
+
+h1{
+    background-color: red;
+    color: white;
+
+    height: 60px;
+    width: 2100px;
+}
+
+/* Контейнер для карточек в ряд */
+.features-grid {
+    display: flex;
+   
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-wrap: wrap;
+   
+    padding: 20px;
+}
+
+/* Красный прямоугольник/квадрат со скругленными углами */
+.feature-card {
+    background-color: #dc2626; /* Насыщенный красный фон */
+    color: #ffffff;            /* Весь текст внутри — белый */
+    border-radius: 16px;       /* Округленные углы */
+    padding: 24px;
+    width: 260px;              /* Фиксированная ширина для аккуратной формы */
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(220, 38, 38, 0.25);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Полупрозрачный белый квадратик под иконку */
+.feature-icon-box {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff; /* Сама SVG-иконка тоже белая */
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+}
+
+/* Белый заголовок */
+.feature-title {
+    color: #ffffff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+}
+
+/* Белое описание */
+.feature-desc {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.catalog-wrapper-gray {
+            background-color: #f3f4f6; /* Мягкий серый фон */
+            border-bottom: 1px solid #e5e7eb;
+            padding: 32px 20px 44px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .catalog-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .catalog-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        .catalog-heading {
+            margin: 0;
+            font-size: 1.85rem;
+            font-weight: 700;
+            color: #111827;
+        }
+
+        /* Кнопки-опции каталога */
+        .catalog-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tab-btn {
+            background-color: #ffffff;
+            color: #374151;
+            border: 1px solid #d1d5db;
+            border-radius: 50px;
+            padding: 9px 18px;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+        }
+
+        .tab-btn:hover {
+            border-color: #dc2626;
+            color: #dc2626;
+        }
+
+        .tab-btn.active {
+            background-color: #dc2626;
+            border-color: #dc2626;
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
+        }
+
+        /* Сетка карточек внутри серого блока */
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .item-card {
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .item-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.09);
+        }
+
+        .item-card.hidden {
+            display: none;
+        }
+
+        .item-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background-color: #dc2626;
+            color: #ffffff;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+
+        .item-badge.badge-dark {
+            background-color: #111827;
+        }
+
+        .item-badge.badge-sale {
+            background-color: #16a34a;
+        }
+
+        .item-image {
+            height: 160px;
+            background: linear-gradient(135deg, #fee2e2 0%, #ffffff 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3.2rem;
+        }
+
+        .item-content {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .catalog-search {
+           
+           margin-right: auto !important; /* Выталкивает всё свободное место вправо, прижимая поиск влево к заголовку */
+           margin-left: 20px !important; 
+           
+
+        }
+
+        .item-title {
+            margin: 0 0 8px 0;
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .item-desc {
+            margin: 0 0 20px 0;
+            font-size: 0.9rem;
+            color: #6b7280;
+            line-height: 1.45;
+        }
+
+        .item-bottom {
+            margin-top: auto;
+            padding-top: 14px;
+            border-top: 1px solid #f3f4f6;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .item-price {
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .item-form {
+            margin: 0;
+        }
+
+        .item-btn {
+            background-color: #dc2626;
+            color: #ffffff;
+            border: none;
+            border-radius: 10px;
+            padding: 9px 16px;
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .item-btn:hover {
+            background-color: #b91c1c;
+        }
+
+        .catalog-empty {
+            text-align: center;
+            padding: 36px 20px;
+            background: #ffffff;
+            border-radius: 16px;
+            color: #6b7280;
+            font-weight: 500;
+        }
+
+        /* 2. Нижние красные карточки преимуществ (прижаты к низу) */
+        .features-grid {
+            margin-top: auto;
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 36px 20px;
+        }
+
+        .feature-card {
+            background-color: #dc2626;
+            color: #ffffff;
+            border-radius: 16px;
+            padding: 24px;
+            width: 260px;
+            min-height: 170px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 6px 16px rgba(220, 38, 38, 0.25);
+        }
+
+        .feature-icon-box {
+            background-color: rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+            width: 52px;
+            height: 52px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 14px;
+        }
+
+        .feature-title {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin: 0 0 8px 0;
+        }
+
+        .feature-desc {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.9rem;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+        /* 3. Кнопка перемещения в начало страницы */
+        .scroll-top-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background-color: #111827;
+            color: #ffffff;
+            border: none;
+            font-size: 1.25rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.25s ease;
+            z-index: 99;
+        }
+
+        .scroll-top-btn.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .scroll-top-btn:hover {
+            background-color: #dc2626;
+        }

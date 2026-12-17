@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    background-color: red;
+    color: white;
+
+    height: 60px;
+    width: 2100px;
+}
+
+.auth-wrapper {
+            min-height: calc(100vh - 80px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* Карточка входа в стиле вашего магазина */
+        .auth-card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 380px;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            border: 1px solid #f0f0f0;
+        }
+
+        .auth-title {
+            margin: 0 0 24px 0;
+            font-size: 22px;
+            font-weight: 700;
+            text-align: center;
+            color: #1f2937;
+        }
+
+        .auth-group {
+            margin-bottom: 18px;
+        }
+
+        .auth-label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #374151;
+        }
+
+        .auth-input {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #d1d5db;
+            border-radius: 10px;
+            font-size: 15px;
+            outline: none;
+            box-sizing: border-box;
+            transition: border-color 0.2s;
+        }
+
+        .auth-input:focus {
+            border-color: #e61c24;
+        }
+
+        .auth-btn {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            background-color: #e61c24;
+            color: #ffffff;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .auth-btn:hover {
+            background-color: #c8141b;
+        }
